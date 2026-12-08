@@ -145,3 +145,5 @@ mlruns/
 outputs/
 random_forest_dir/
 multirun/
+Miniforge3.sh
+src/basic_cleaning/clean_sample.csv
